@@ -625,7 +625,7 @@ function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
   const [status, setStatus] = useState({ type: '', text: '' });
   const [loading, setLoading] = useState(false);
-  const apiBase = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+  const apiBase = import.meta.env.VITE_API_URL || 'https://mohammed-tabrez-portfolio.onrender.com';
 
   const handleSubmit = async (event) => {
     event.preventDefault();
