@@ -37,16 +37,16 @@ export const portfolioData = {
   ],
   nav: ['About', 'Skills', 'Projects', 'Experience', 'Resume', 'Contact'],
   skills: [
-    { name: 'Manual Testing', icon: FiCheckCircle, level: 92, group: 'QA' },
+    { name: 'Manual Testing', icon: FiCheckCircle, level: 90, group: 'QA' },
     { name: 'Regression Testing', icon: FiActivity, level: 90, group: 'QA' },
-    { name: 'API Testing', icon: FiSearch, level: 86, group: 'QA' },
-    { name: 'Selenium / Playwright', icon: FiTool, level: 68, group: 'Automation' },
-    { name: 'React', icon: FiLayout, level: 84, group: 'Frontend' },
-    { name: 'JavaScript', icon: FiCode, level: 88, group: 'Core' },
-    { name: 'Node.js / Express', icon: FiServer, level: 82, group: 'Backend' },
-    { name: 'MongoDB / MySQL', icon: FiDatabase, level: 78, group: 'Database' },
+    { name: 'API Testing', icon: FiSearch, level: 75, group: 'QA' },
+    { name: 'Selenium / Playwright', icon: FiTool, level: 30, group: 'Automation' },
+    { name: 'React', icon: FiLayout, level: 30, group: 'Frontend' },
+    { name: 'JavaScript', icon: FiCode, level: 60, group: 'Core' },
+    { name: 'Node.js / Express', icon: FiServer, level: 50, group: 'Backend' },
+    { name: 'MongoDB / MySQL', icon: FiDatabase, level: 40, group: 'Database' },
     { name: 'Git / GitHub / Jira', icon: FiGitBranch, level: 84, group: 'Workflow' },
-    { name: 'Accessibility Basics', icon: FiShield, level: 72, group: 'Quality' }
+    { name: 'Accessibility Basics', icon: FiShield, level: 70, group: 'Quality' }
   ],
   highlights: [
     'I test with a developer mindset, which helps me isolate root causes instead of only reporting symptoms.',
